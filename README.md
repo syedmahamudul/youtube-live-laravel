@@ -55,3 +55,9 @@ Run the Laravel test suite with:
 
 ```bash
 php artisan test
+
+## Local Development
+
+Start the Laravel development server:
+
+php artisan serve
